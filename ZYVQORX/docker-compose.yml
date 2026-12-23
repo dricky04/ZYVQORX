@@ -1,8 +1,0 @@
-services:
-  pocket-option-ai:
-    build: .
-    container_name: pocket-option-ai
-    restart: unless-stopped
-    env_file: .env
-    volumes:
-      - ./data:/app/data
